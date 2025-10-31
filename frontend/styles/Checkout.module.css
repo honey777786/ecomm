@@ -1,0 +1,15 @@
+/* styles/Checkout.module.css */
+.container {
+  max-width: 700px;
+  margin: 28px auto;
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+}
+
+.form { display:flex; flex-direction:column; gap:12px; }
+.row { display:flex; flex-direction:column; gap:6px; }
+.row input, .row textarea { padding:8px; border-radius:6px; border:1px solid #e5e7eb; }
+
+.summary { margin-top:8px; }
+.place { background:#0070f3; color:#fff; padding:10px 14px; border-radius:8px; border:none; font-weight:700; }

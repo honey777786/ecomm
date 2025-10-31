@@ -1,0 +1,1 @@
+# Backend (Express)\n1. Copy .env.example to .env and fill values (MONGO_URI, JWT_SECRET).\n2. Install: npm install\n3. Seed (optional): npm run seed\n4. Start: npm run dev or npm start\n

@@ -1,0 +1,1 @@
+# MERN Next Ecom (Demo)\nSee backend/README.md and frontend/README.md

@@ -1,0 +1,4 @@
+import dotenv from "dotenv"; import connectDB from "../config/db.js"; import Product from "../models/Product.js"; import User from "../models/User.js"; dotenv.config(); await connectDB();
+const products=[{name:"Sample Phone",description:"Great phone",price:199,category:"electronics",stock:10,image:"/placeholder.png"},{name:"Sample Shoe",description:"Comfortable shoe",price:59,category:"fashion",stock:20,image:"/placeholder.png"}];
+const run=async()=>{ try{ await Product.deleteMany(); await User.deleteMany(); await Product.insertMany(products); const admin=new User({name:"Admin",email:"admin@example.com",password:"password"}); await admin.save(); console.log("Seed done"); process.exit(); }catch(err){console.error(err);process.exit(1);} };
+run();
